@@ -69,14 +69,14 @@ Created an interactive, single-page dashboard featuring:
 
 ## Dashboard Preview
 
-![Supply Chain Analytics Dashboard](Supply_Chain_Dashboard.png)
+![Supply Chain Analytics Dashboard](output/Supply_Chain_Dashboard.png)
 
 ## Project Files
 
 | File | Description |
 |---|---|
-| `01_Data_Inspection.ipynb` | Python data inspection, cleaning, and EDA |
-| `01_Supply_Chain_Analysis.sql` | SQL analysis queries |
+| `notebooks/01_Data_Inspection.ipynb` | Python data inspection, cleaning, and EDA |
+| `sql/01_Supply_Chain_Analysis.sql` | SQL analysis queries |
 | `Supply_Chain_Analytics_Dashboard.pbix` | Power BI dashboard |
 | `Supply_Chain_Dashboard.png` | Dashboard screenshot |
 
